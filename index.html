@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMeteor - Privacy Policy</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: linear-gradient(145deg, #1e1e1e, #121212);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border-top: 4px solid #e50914; /* اللون الأحمر في تصميمك */
+        }
+        .lang-switch {
+            text-align: left;
+            margin-bottom: 20px;
+        }
+        button {
+            background-color: #e50914;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        h1 { color: #ffffff; text-align: center; }
+        h2 { color: #e50914; border-bottom: 1px solid #333; padding-bottom: 10px; }
+        .content-en { display: none; text-align: left; direction: ltr; }
+        .content-ar { display: block; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="lang-switch">
+        <button onclick="switchLang()">English / عربي</button>
+    </div>
+
+    <div id="ar" class="content-ar">
+        <h1>سياسة الخصوصية لـ CineMeteor</h1>
+        <p>تاريخ التحديث: مارس 2024</p>
+        
+        <h2>1. المعلومات التي نجمعها</h2>
+        <p>نجمع بريدك الإلكتروني واسمك عند إنشاء حساب لضمان مزامنة مفضلتك عبر الأجهزة.</p>
+
+        <h2>2. استخدام البيانات</h2>
+        <p>تُستخدم بياناتك فقط لتخصيص تجربتك وحفظ قائمة الأفلام الخاصة بك.</p>
+
+        <h2>3. خدمات الطرف الثالث</h2>
+        <p>نستخدم بيانات الأفلام من مصادر مثل TMDB، ولكننا لا نشارك بياناتك الشخصية معهم.</p>
+
+        <h2>4. حذف البيانات</h2>
+        <p>يمكنك طلب حذف حسابك وبياناتك بالكامل عبر إعدادات التطبيق أو مراسلتنا.</p>
+    </div>
+
+    <div id="en" class="content-en">
+        <h1>Privacy Policy for CineMeteor</h1>
+        <p>Last Updated: March 2024</p>
+        
+        <h2>1. Information Collection</h2>
+        <p>We collect your email and name when you create an account to ensure your favorites are synced across devices.</p>
+
+        <h2>2. Data Usage</h2>
+        <p>Your data is used solely to personalize your experience and manage your watchlist.</p>
+
+        <h2>3. Third-Party Services</h2>
+        <p>We fetch movie details via APIs like TMDB, but we do not share your personal identification with them.</p>
+
+        <h2>4. Data Deletion</h2>
+        <p>You can request to delete your account and all associated data at any time via app settings.</p>
+    </div>
+</div>
+
+<script>
+    function switchLang() {
+        var ar = document.getElementById('ar');
+        var en = document.getElementById('en');
+        if (ar.style.display === "none") {
+            ar.style.display = "block";
+            en.style.display = "none";
+            document.documentElement.dir = "rtl";
+        } else {
+            ar.style.display = "none";
+            en.style.display = "block";
+            document.documentElement.dir = "ltr";
+        }
+    }
+</script>
+
+</body>
+</html>
