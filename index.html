@@ -3,40 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CineMeteor - Privacy Policy</title>
+    <title>CineMeteor - Privacy & Data Deletion</title>
     <style>
+        :root {
+            --primary-red: #e50914;
+            --bg-dark: #121212;
+            --card-bg: #1e1e1e;
+            --text-main: #e0e0e0;
+            --text-dim: #a0a0a0;
+        }
+
         body {
-            background-color: #121212;
-            color: #e0e0e0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.6;
             margin: 0;
-            padding: 20px;
+            padding: 10px;
+            display: flex;
+            justify-content: center;
         }
+
         .container {
             max-width: 800px;
-            margin: auto;
-            background: linear-gradient(145deg, #1e1e1e, #121212);
+            width: 100%;
+            margin: 20px auto;
+            background: linear-gradient(145deg, var(--card-bg), #141414);
             padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-            border-top: 4px solid #e50914; /* اللون الأحمر في تصميمك */
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            border-top: 5px solid var(--primary-red);
         }
-        .lang-switch {
-            text-align: left;
-            margin-bottom: 20px;
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
         }
-        button {
-            background-color: #e50914;
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
             color: white;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .logo span { color: var(--primary-red); }
+
+        .lang-switch-btn {
+            background-color: transparent;
+            color: var(--primary-red);
+            border: 2px solid var(--primary-red);
+            padding: 8px 20px;
+            border-radius: 50px;
             cursor: pointer;
             font-weight: bold;
+            transition: 0.3s;
+            margin-bottom: 30px;
         }
-        h1 { color: #ffffff; text-align: center; }
-        h2 { color: #e50914; border-bottom: 1px solid #333; padding-bottom: 10px; }
+
+        .lang-switch-btn:hover {
+            background-color: var(--primary-red);
+            color: white;
+        }
+
+        h2 { 
+            color: var(--primary-red); 
+            border-bottom: 1px solid #333; 
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        p { color: var(--text-dim); font-size: 1.05rem; }
+
+        .deletion-box {
+            margin-top: 50px;
+            padding: 25px;
+            background: rgba(229, 9, 20, 0.05);
+            border: 1px dashed var(--primary-red);
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .btn-delete {
+            display: inline-block;
+            background-color: var(--primary-red);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 15px;
+            transition: transform 0.2s;
+        }
+
+        .btn-delete:hover { transform: scale(1.05); }
+
+        /* التحكم في إظهار اللغات */
         .content-en { display: none; text-align: left; direction: ltr; }
         .content-ar { display: block; }
     </style>
@@ -44,42 +106,64 @@
 <body>
 
 <div class="container">
-    <div class="lang-switch">
-        <button onclick="switchLang()">English / عربي</button>
+    <div style="text-align: center;">
+        <button class="lang-switch-btn" onclick="switchLang()">English / العربية</button>
     </div>
 
     <div id="ar" class="content-ar">
-        <h1>سياسة الخصوصية لـ CineMeteor</h1>
-        <p>تاريخ التحديث: مارس 2024</p>
-        
-        <h2>1. المعلومات التي نجمعها</h2>
-        <p>نجمع بريدك الإلكتروني واسمك عند إنشاء حساب لضمان مزامنة مفضلتك عبر الأجهزة.</p>
+        <div class="header">
+            <div class="logo">Cine<span>Meteor</span></div>
+            <h1>سياسة الخصوصية</h1>
+            <p>آخر تحديث: مارس 2026</p>
+        </div>
+
+        <h2>1. جمع المعلومات</h2>
+        <p>نقوم بجمع اسمك وبريدك الإلكتروني فقط عند إنشاء حساب، وذلك لتمكين ميزة المزامنة السحابية لقائمة مفضلتك.</p>
 
         <h2>2. استخدام البيانات</h2>
-        <p>تُستخدم بياناتك فقط لتخصيص تجربتك وحفظ قائمة الأفلام الخاصة بك.</p>
+        <p>تُستخدم بياناتك لتخصيص تجربتك داخل التطبيق، وحفظ الأفلام في مكتبتك الخاصة للرجوع إليها لاحقاً.</p>
 
-        <h2>3. خدمات الطرف الثالث</h2>
-        <p>نستخدم بيانات الأفلام من مصادر مثل TMDB، ولكننا لا نشارك بياناتك الشخصية معهم.</p>
+        <h2>3. مصادر البيانات (TMDB)</h2>
+        <p>يستخدم CineMeteor واجهة برمجة تطبيقات TMDB لجلب تفاصيل الأفلام والصور. نحن لا نشارك أي معلومات تعريف شخصية مع مزودي البيانات الخارجيين.</p>
 
-        <h2>4. حذف البيانات</h2>
-        <p>يمكنك طلب حذف حسابك وبياناتك بالكامل عبر إعدادات التطبيق أو مراسلتنا.</p>
+        <h2>4. أمان البيانات</h2>
+        <p>نحن نلتزم بحماية بياناتك ولا نقوم ببيعها أو مشاركتها مع أي أطراف ثالثة لأغراض إعلانية.</p>
+
+        <div class="deletion-box">
+            <h2>طلب حذف الحساب والبيانات</h2>
+            <p>يمكنك طلب حذف حسابك وجميع بياناتك المرتبطة بـ CineMeteor نهائياً. سيتم معالجة طلبك خلال 48 ساعة.</p>
+            <a href="mailto:SUPPORT_EMAIL@EXAMPLE.COM?subject=Request Data Deletion - CineMeteor" class="btn-delete">
+                إرسال طلب حذف البيانات
+            </a>
+        </div>
     </div>
 
     <div id="en" class="content-en">
-        <h1>Privacy Policy for CineMeteor</h1>
-        <p>Last Updated: March 2024</p>
-        
+        <div class="header">
+            <div class="logo">Cine<span>Meteor</span></div>
+            <h1>Privacy Policy</h1>
+            <p>Last Updated: March 2026</p>
+        </div>
+
         <h2>1. Information Collection</h2>
-        <p>We collect your email and name when you create an account to ensure your favorites are synced across devices.</p>
+        <p>We collect your name and email address only when you create an account to enable cloud sync for your favorites.</p>
 
         <h2>2. Data Usage</h2>
-        <p>Your data is used solely to personalize your experience and manage your watchlist.</p>
+        <p>Your data is used to personalize your app experience and manage your movie watchlist across devices.</p>
 
-        <h2>3. Third-Party Services</h2>
-        <p>We fetch movie details via APIs like TMDB, but we do not share your personal identification with them.</p>
+        <h2>3. Data Sources (TMDB)</h2>
+        <p>CineMeteor uses the TMDB API for movie details and visuals. We do not share any personal identification with external data providers.</p>
 
-        <h2>4. Data Deletion</h2>
-        <p>You can request to delete your account and all associated data at any time via app settings.</p>
+        <h2>4. Data Security</h2>
+        <p>We are committed to protecting your data. We do not sell or share your personal info with third parties for advertising.</p>
+
+        <div class="deletion-box">
+            <h2>Account & Data Deletion</h2>
+            <p>You have the right to request the permanent deletion of your account and all associated data. Requests are processed within 48 hours.</p>
+            <a href="mailto:SUPPORT_EMAIL@EXAMPLE.COM?subject=Request Data Deletion - CineMeteor" class="btn-delete">
+                Request Data Deletion
+            </a>
+        </div>
     </div>
 </div>
 
@@ -91,10 +175,12 @@
             ar.style.display = "block";
             en.style.display = "none";
             document.documentElement.dir = "rtl";
+            document.documentElement.lang = "ar";
         } else {
             ar.style.display = "none";
             en.style.display = "block";
             document.documentElement.dir = "ltr";
+            document.documentElement.lang = "en";
         }
     }
 </script>
